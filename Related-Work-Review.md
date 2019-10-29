@@ -10,13 +10,13 @@ There are two parts in the related works. The first part is the frameworks built
 
 2. Web Assembly Documents
     
-    There are several developments on Web-based WASM.
+    **There are several developments on Web-based WASM.**
     
     [The official guild](https://webassembly.org/getting-started/developers-guide/) describes the fundamental usage of WASM in Windows/IOS/Linux. It talks about the Web-based WASM. However, the toolchain "emsdk" is usable on Intel but may not be on the Arm processors.
 
     [Rust](https://rustwasm.github.io/docs/book/introduction.html) is a programming language that can be converted into WASM. The setup on Raspberry Pi has some troubles but they are expected to be solved. This may also work for Web-based WASM.
 
 
-    There are some Hello-World tutorials:
+    **There are some Hello-World tutorials:**
 
     Running a [funcition](https://medium.com/@dai_shi/my-first-webassembly-trial-with-node-js-only-a9281641e9ed) on Raspberry Pi which is written in .WAT and compiled into .WASM with "npx wat2wasm".
